@@ -30,3 +30,5 @@ ring.removeNode("cache-2");                         // only cache-2's keys move
 `mvn test` runs functional tests plus concurrency tests: lost-update detection,
 exactly-once add/remove under contention, readers during node churn, and batch
 atomicity. Removing the write lock makes the concurrency suite fail.
+
+![CI](https://github.com/Ferysuryanta/consistent-hash-ring/actions/workflows/ci.yml/badge.svg)
